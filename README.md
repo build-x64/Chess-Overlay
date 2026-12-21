@@ -83,3 +83,7 @@ Fair warning: most online chess apps and sites ban engine help in rated or ranke
 - `app/src/main/java/com/chessoverlay/overlay` - foreground service, floating window and session
 - `app/src/main/java/com/chessoverlay/ui` - Compose screens, overlay panel and board drawing
 - `app/src/main/jniLibs` - place for `libstockfish.so`
+
+# Preview
+<img width="491" height="1024" alt="image" src="https://github.com/user-attachments/assets/dae54f07-b957-4a32-9ed5-854fcb9b6986" />
+
